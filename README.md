@@ -22,13 +22,6 @@ ASPIRE is an AI-assisted learning platform designed to support personalised educ
 To make education more personalised, engaging, and responsive by supporting different learning needs and helping students learn at their own pace.
 
 
-## PROJECT INFORMATION
-
-**Project Name    :** ASPIRE  
-**Full Form       :** AI Support for Personalised Instruction and Responsive Education  
-**Project Category:** AI-Assisted Education Technology  
-**Hackathon       :** SFIC Hackathon 2026
-
 ## OUR VISION
 
 To create a learning environment where every student receives the support, guidance, and learning experience they need to reach their full potential.
