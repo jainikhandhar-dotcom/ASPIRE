@@ -7,15 +7,15 @@ ASPIRE is an AI-assisted learning platform designed to support personalised educ
 
 ## KEY FEATURES
 
-- **Personalised Learning:** Learning experiences tailored according to students’ class, board, stream, and group.
-- **Topic-Wise Learning:** Organised educational content to help students learn concepts step by step.
-- **Interactive Quizzes:** Topic-based quizzes to evaluate understanding and reinforce learning.
-- **Gamified Learning Roadmap:** A structured learning journey designed to make learning engaging and motivating.
-- **Performance Tracking:** Tracks quiz results and learning progress.
-- **Weak-Area Identification:** Helps students identify concepts that need additional practice.
+- **Personalised Learning            :** Learning experiences tailored according to students’ class, board, stream, and                                               group.
+- **Topic-Wise Learning              :** Organised educational content to help students learn concepts step by step.
+- **Interactive Quizzes              :** Topic-based quizzes to evaluate understanding and reinforce learning.
+- **Gamified Learning Roadmap        :** A structured learning journey designed to make learning engaging and motivating.
+- **Performance Tracking             :** Tracks quiz results and learning progress.
+- **Weak-Area Identification         :** Helps students identify concepts that need additional practice.
 - **Personalised Learning Suggestions:** Recommends learning activities based on quiz performance.
-- **Achievement Badges:** Recognises student progress and learning milestones.
-- **Parent Progress Sharing:** Keeps parents informed about students’ quiz performance, learning progress, and areas requiring improvement.
+- **Achievement Badges               :** Recognises student progress and learning milestones.
+- **Parent Progress Sharing          :** Keeps parents informed about students’ quiz performance, learning progress, and                                              areas requiring improvement.
 
 ## OBJECTIVES
 
@@ -24,10 +24,10 @@ To make education more personalised, engaging, and responsive by supporting diff
 
 ## PROJECT INFORMATION
 
-**Project Name:** ASPIRE  
-**Full Form:** AI Support for Personalised Instruction and Responsive Education  
+**Project Name    :** ASPIRE  
+**Full Form       :** AI Support for Personalised Instruction and Responsive Education  
 **Project Category:** AI-Assisted Education Technology  
-**Hackathon:** SFIC Hackathon 2026
+**Hackathon       :** SFIC Hackathon 2026
 
 ## OUR VISION
 
