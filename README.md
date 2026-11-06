@@ -1,4 +1,4 @@
-# ASPIRE 🎓
+# ASPIRE 
 ### AI Support for Personalised Instruction and Responsive Education
 
 **Different learners. Different needs. One platform.**
